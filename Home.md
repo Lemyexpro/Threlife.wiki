@@ -1,1 +1,1 @@
-Welcome to the Threlife wiki!
+The wiki of threlife for search some informations and fun facts... maybe anagrams and encrypted code for get some information extra
